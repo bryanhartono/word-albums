@@ -77,7 +77,7 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
   <header>
     <span class="eyebrow">Word Albums</span>
     <h1>Privacy Policy</h1>
-    <p class="dates">Effective 29 November 2026 · Last updated 5 December 2026</p>
+    <p class="dates">Effective 29 November 2026 · Last updated 9 December 2026</p>
   </header>
 
   <p>This policy explains what information the Word Albums mobile game ("the game") uses, why, and the choices you have. The game is published by CloudBrew Studio (Bryan Hartono) ("we", "us"). It applies to the game on Android and iOS.</p>
@@ -88,6 +88,7 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
       <li>We don't ask for your name, email, or an account, and we don't run our own servers.</li>
       <li>Your level progress, settings, and Remove Ads purchase are saved only on your device.</li>
       <li>The game shows ads from Google AdMob. Google may collect device identifiers and usage data to show and measure ads.</li>
+      <li>On Android, the game uses Google Analytics for Firebase to count how players progress through levels (which levels are started, won or retried) so we can find levels that are too hard. It never uses your advertising ID for this. In the EEA, UK and Switzerland it only runs if you agree in the consent form.</li>
       <li>Purchases are handled by Google Play or the Apple App Store. We never see your payment details.</li>
     </ul>
   </aside>
@@ -120,7 +121,21 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
   </section>
 
   <section>
-    <h2><span class="n">3</span>Consent and your ad choices</h2>
+    <h2><span class="n">3</span>Game analytics (Google Analytics for Firebase)</h2>
+    <p>On Android, the game sends information about how the game is played to Google Analytics for Firebase, so we can see which levels are too hard and whether players come back, and improve the game. Google Analytics may collect:</p>
+    <ul>
+      <li>a random app instance ID created by Firebase for this install of the game (not your advertising ID, which the game never sends to Google Analytics);</li>
+      <li>level events: the level number, whether it was started, won, retried or left, when the tray filled up, extra tray slots, hints, undos and Album Swaps used, and how long the level took;</li>
+      <li>how often and how long you play (sessions and time in the game), the highest level you have reached, and whether you own Remove Ads;</li>
+      <li>purchases made through Google Play (which product and its price, never your payment details), and which ads were shown;</li>
+      <li>device and app information, such as device model, operating system, language, app version, and when the game was first opened;</li>
+      <li>your approximate location (country or region), which Google works out from your IP address.</li>
+    </ul>
+    <p>This information is not used for advertising: the game tells Google Analytics that ad storage, ad user data and ad personalisation are not allowed. In the European Economic Area, the UK and Switzerland, Google Analytics only runs if you agree to "Store and/or access information on a device" in the consent form, and you can change your choice at any time in <strong>Settings → Privacy options</strong>. Google Analytics keeps the event data linked to this install of the game for up to 14 months; after that, only reports that combine many players remain. Learn more in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>Consent and your ad choices</h2>
     <ul>
       <li><strong>European Economic Area, UK, and Switzerland:</strong> on first launch the game shows Google's consent form so you can choose how your data is used for ads. You can change your choice at any time in <strong>Settings → Privacy options</strong> inside the game.</li>
       <li><strong>iPhone and iPad:</strong> the game only uses your advertising identifier if you allow tracking when iOS asks. You can change this in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
@@ -131,12 +146,12 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
   </section>
 
   <section>
-    <h2><span class="n">4</span>In-app purchases</h2>
-    <p>The game offers optional purchases: Remove Ads, and packs of coins to spend in the game. Payments are processed entirely by Google Play or the Apple App Store under their own terms and privacy policies. We receive only confirmation that a purchase was made, so the game can turn ads off or add your coins, and restore Remove Ads on a new device. Coins are stored only on your device, so coins are not restored on a new device or after the game's data is cleared. We never receive your card number, billing address, or account password. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+    <h2><span class="n">5</span>In-app purchases</h2>
+    <p>The game offers optional purchases: Remove Ads, and packs of coins to spend in the game. Payments are processed entirely by Google Play or the Apple App Store under their own terms and privacy policies. We receive only confirmation that a purchase was made, so the game can turn ads off or add your coins, and restore Remove Ads on a new device. On Android, Google Analytics for Firebase also records which product was bought and its price (see section 3). Coins are stored only on your device, so coins are not restored on a new device or after the game's data is cleared. We never receive your card number, billing address, or account password. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
   </section>
 
   <section>
-    <h2><span class="n">5</span>Who receives data</h2>
+    <h2><span class="n">6</span>Who receives data</h2>
     <div class="table-wrap">
       <table>
         <thead>
@@ -144,6 +159,7 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
         </thead>
         <tbody>
           <tr><td>Google AdMob</td><td>Showing and measuring ads, fraud prevention</td><td>Advertising ID, IP address, device and app info, ad interactions, diagnostics</td></tr>
+          <tr><td>Google Analytics for Firebase</td><td>Understanding level progress and whether players return (Android)</td><td>App instance ID, level events, sessions and play time, highest level, purchases, ads shown, device and app info, approximate location</td></tr>
           <tr><td>Google UMP</td><td>Asking for and storing ad consent (EEA, UK, Switzerland)</td><td>Your consent choice, device info</td></tr>
           <tr><td>Google Play Billing</td><td>Remove Ads and coin purchases on Android</td><td>Purchase confirmation and token</td></tr>
           <tr><td>Apple App Store</td><td>Remove Ads and coin purchases on iOS</td><td>Purchase confirmation</td></tr>
@@ -154,37 +170,37 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--m
   </section>
 
   <section>
-    <h2><span class="n">6</span>What the game does not do</h2>
+    <h2><span class="n">7</span>What the game does not do</h2>
     <ul>
       <li>No accounts, sign-in, chat, or user profiles.</li>
-      <li>No analytics service of our own.</li>
+      <li>No analytics servers of our own. Game analytics go only to Google Analytics for Firebase (see section 3).</li>
       <li>No access to your contacts, photos, camera, microphone, or precise location.</li>
     </ul>
-    <p>The game asks Android for internet access (to load ads and purchases) and vibration (for haptic feedback when you play).</p>
+    <p>The game asks Android for internet access (to load ads and purchases, and to send game analytics) and vibration (for haptic feedback when you play).</p>
   </section>
 
   <section>
-    <h2><span class="n">7</span>Children</h2>
+    <h2><span class="n">8</span>Children</h2>
     <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided personal information through the game, contact us and we will help remove it.</p>
   </section>
 
   <section>
-    <h2><span class="n">8</span>Data retention and deletion</h2>
-    <p>Data on your device stays until you clear the game's data or uninstall it. We hold no personal data on our own systems, so there is nothing for us to delete. Data collected by Google is kept under Google's retention policies; you can manage or delete it through your <a href="https://myaccount.google.com/data-and-privacy">Google account</a> or by resetting your advertising ID.</p>
+    <h2><span class="n">9</span>Data retention and deletion</h2>
+    <p>Data on your device stays until you clear the game's data or uninstall it. We hold no personal data on our own systems, so there is nothing for us to delete. Google Analytics for Firebase keeps game analytics linked to your install for up to 14 months; after that, only reports that combine many players remain. Other data collected by Google is kept under Google's retention policies; you can manage or delete it through your <a href="https://myaccount.google.com/data-and-privacy">Google account</a> or by resetting your advertising ID.</p>
   </section>
 
   <section>
-    <h2><span class="n">9</span>Your rights</h2>
+    <h2><span class="n">10</span>Your rights</h2>
     <p>Depending on where you live (for example under the GDPR in Europe or the CCPA in California), you may have the right to access, correct, delete, or object to the use of your personal data, and to withdraw consent. Because we don't hold personal data ourselves, most requests are best handled through the controls above or through Google and Apple directly. You can still contact us and we'll help.</p>
   </section>
 
   <section>
-    <h2><span class="n">10</span>Changes to this policy</h2>
+    <h2><span class="n">11</span>Changes to this policy</h2>
     <p>If we change this policy, we'll update this page and the "Last updated" date above. Significant changes will also be noted in the game's store listing.</p>
   </section>
 
   <section>
-    <h2><span class="n">11</span>Contact</h2>
+    <h2><span class="n">12</span>Contact</h2>
     <p>Questions about this policy or your privacy? Email <a href="mailto:bryanhartono03@gmail.com">bryanhartono03@gmail.com</a>.</p>
   </section>
 
