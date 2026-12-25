@@ -2,12 +2,165 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Word Albums</title>
-<meta http-equiv="refresh" content="0; url=privacy/">
-<link rel="canonical" href="privacy/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CloudBrew Studio: cozy puzzle games for your phone</title>
+<meta name="description" content="CloudBrew Studio is a small independent game studio. Our first game, Word Albums, is a cozy picture sorting puzzle with 2,000 levels, free on Google Play.">
+<meta name="theme-color" content="#802136">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CloudBrew Studio">
+<meta property="og:description" content="Cozy puzzle games for your phone. Try a tiny level of Word Albums in your browser.">
+<meta property="og:url" content="https://bryanhartono.github.io/word-albums/">
+<meta property="og:image" content="https://bryanhartono.github.io/word-albums/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://bryanhartono.github.io/word-albums/">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/fredoka.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"CloudBrew Studio","url":"https://bryanhartono.github.io/word-albums/","email":"bryanhartono03@gmail.com"},
+{"@type":"VideoGame","name":"Word Albums: Picture Sort","description":"A cozy picture sorting puzzle with 2,000 levels.","genre":["Word","Puzzle"],"gamePlatform":"Android","operatingSystem":"Android","applicationCategory":"GameApplication","url":"https://play.google.com/store/apps/details?id=com.wordalbums.game","image":"https://bryanhartono.github.io/word-albums/img/share.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"CloudBrew Studio"}}
+]}
+</script>
 </head>
 <body>
-<p><a href="privacy/">Word Albums Privacy Policy</a></p>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="felt hero">
+  <header class="wrap top">
+    <a class="brand" href="./" aria-label="CloudBrew Studio, home">
+      <svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><path fill="#fff" d="M20 25a7.500 7.500 0 0 1-.4-15A11.500 11.500 0 0 1 41 8.200 8.500 8.500 0 0 1 44.500 25z"/><path fill="none" stroke="#ff9db5" stroke-width="4.500" d="M50 35.500h2a5.500 5.500 0 0 1 0 11h-5"/><path fill="#ff9db5" d="M9 31h42c0 12-7 21-21 21S9 43 9 31z"/><path fill="#ffe089" d="M9 31h42l-.5 4.500h-41z"/><rect x="12" y="55" width="36" height="5" rx="2.500" fill="#ffe089"/></svg>
+      <span>CloudBrew Studio</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#word-albums">Word Albums</a>
+      <a href="#studio">Studio</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap intro">
+    <div class="pitch">
+      <h1>Cozy puzzle games, one tap at a time</h1>
+      <p>CloudBrew Studio is a small independent game studio. Our first game, Word Albums, is out now for Android.</p>
+      <p>Here is a tiny level to try. Tap the front card of a stack and it goes to its album.</p>
+      <p class="actions">
+        <a class="btn gold" href="https://play.google.com/store/apps/details?id=com.wordalbums.game">Get it on Google Play</a>
+        <a class="plain" href="#word-albums">About the game</a>
+      </p>
+    </div>
+
+    <section class="demo" aria-label="Try a tiny level">
+      <div class="albums" id="albums"></div>
+      <p class="next" id="next"></p>
+      <div class="stacks" id="stacks"></div>
+      <div class="tray"><span>Tray</span><div id="tray"></div></div>
+      <div class="won" id="won" hidden>
+        <img src="img/icon.webp" alt="" width="112" height="112">
+        <h2>Level clear!</h2>
+        <p>There are 2,000 more in the game.</p>
+        <a class="btn gold" href="https://play.google.com/store/apps/details?id=com.wordalbums.game">Get it on Google Play</a>
+        <button class="btn berry" id="again" type="button">Play again</button>
+      </div>
+      <p class="sr" id="say" aria-live="polite"></p>
+      <noscript><img src="img/level.webp" alt="A level of Word Albums: two open albums, six stacks of picture cards and a tray" width="720" height="1280"></noscript>
+    </section>
+  </main>
+</div>
+
+<section class="paper" id="word-albums">
+  <div class="wrap game">
+    <div class="about">
+      <div class="title">
+        <img src="img/icon.webp" alt="Word Albums app icon: an open photo album with a strawberry card" width="120" height="120">
+        <div>
+          <h2>Word Albums</h2>
+          <p>A picture sorting puzzle for Android</p>
+        </div>
+      </div>
+      <p>Every card shows a word and its picture, and every card belongs in an album: the apple goes to Fruits, the trumpet to Music, the rocket to Space. Only a few albums are open at a time, so cards for the others wait in your tray. Fill the tray and the level is over, so it pays to look ahead.</p>
+      <dl>
+        <div><dt>2,000 levels</dt><dd>A solver has checked each one, so every level can be won. From level 20, every fifth level is a hard one.</dd></div>
+        <div><dt>An album book to fill</dt><dd>Win levels to collect 146 photos, then start on the gold set.</dd></div>
+        <div><dt>Something new each day</dt><dd>A fresh daily album from level 10, and a seven-day gift calendar.</dd></div>
+        <div><dt>Plays offline</dt><dd>No account and no sign-in. Hints, undo and Album Swap help when you're stuck.</dd></div>
+        <div><dt>Free with ads</dt><dd>One purchase removes banner ads and ads between levels for good. Coin packs are optional.</dd></div>
+      </dl>
+      <p class="actions"><a class="btn gold" href="https://play.google.com/store/apps/details?id=com.wordalbums.game">Get it on Google Play</a></p>
+    </div>
+    <figure class="phone">
+      <video src="img/play.mp4" poster="img/play.webp" width="540" height="960" muted loop playsinline preload="none" aria-label="Level 3 being played: cards fly into the Weather and Kitchen albums until the level is won"></video>
+      <button type="button" class="btn berry" id="film">Play video</button>
+    </figure>
+  </div>
+</section>
+
+<section class="felt sea" aria-labelledby="screens-h">
+  <div class="wrap">
+    <h2 id="screens-h">A new table colour every chapter</h2>
+  </div>
+  <ul class="screens" tabindex="0" aria-label="Screenshots of Word Albums">
+    <li><img loading="lazy" src="img/level.webp" width="720" height="1280" alt="Level 64 on a burgundy table"><span>Level 64</span></li>
+    <li><img loading="lazy" src="img/home.webp" width="720" height="1280" alt="The lobby in the Lagoon chapter, ready for level 23"><span>The lobby</span></li>
+    <li><img loading="lazy" src="img/blue.webp" width="720" height="1280" alt="Level 34 on a blue table"><span>Level 34</span></li>
+    <li><img loading="lazy" src="img/book.webp" width="720" height="1280" alt="The album book open at the Music page, seven of eight photos collected"><span>The album book</span></li>
+    <li><img loading="lazy" src="img/daily.webp" width="720" height="1280" alt="A daily album on a green table"><span>A daily album</span></li>
+    <li><img loading="lazy" src="img/hard.webp" width="720" height="1280" alt="Level 45, a hard level on a purple table"><span>A hard level</span></li>
+    <li><img loading="lazy" src="img/gold.webp" width="720" height="1280" alt="The gold photo set, Safari page complete"><span>The gold set</span></li>
+  </ul>
+  <div class="wrap">
+    <h2>The 18 albums</h2>
+    <ul class="shelf" id="shelf">
+      <li><b>Fruits</b><img loading="lazy" src="img/cards/apple.webp" alt="" title="Apple" width="128" height="128"><img loading="lazy" src="img/cards/banana.webp" alt="" title="Banana" width="128" height="128"><img loading="lazy" src="img/cards/cherry.webp" alt="" title="Cherry" width="128" height="128"></li>
+      <li><b>Farm</b><img loading="lazy" src="img/cards/cow.webp" alt="" title="Cow" width="128" height="128"><img loading="lazy" src="img/cards/sheep.webp" alt="" title="Sheep" width="128" height="128"><img loading="lazy" src="img/cards/duck.webp" alt="" title="Duck" width="128" height="128"></li>
+      <li><b>Safari</b><img loading="lazy" src="img/cards/lion.webp" alt="" title="Lion" width="128" height="128"><img loading="lazy" src="img/cards/zebra.webp" alt="" title="Zebra" width="128" height="128"><img loading="lazy" src="img/cards/giraffe.webp" alt="" title="Giraffe" width="128" height="128"></li>
+      <li><b>Ocean</b><img loading="lazy" src="img/cards/whale.webp" alt="" title="Whale" width="128" height="128"><img loading="lazy" src="img/cards/octopus.webp" alt="" title="Octopus" width="128" height="128"><img loading="lazy" src="img/cards/crab.webp" alt="" title="Crab" width="128" height="128"></li>
+      <li><b>Sports</b><img loading="lazy" src="img/cards/soccer.webp" alt="" title="Soccer" width="128" height="128"><img loading="lazy" src="img/cards/tennis.webp" alt="" title="Tennis" width="128" height="128"><img loading="lazy" src="img/cards/surfing.webp" alt="" title="Surfing" width="128" height="128"></li>
+      <li><b>Music</b><img loading="lazy" src="img/cards/piano.webp" alt="" title="Piano" width="128" height="128"><img loading="lazy" src="img/cards/guitar.webp" alt="" title="Guitar" width="128" height="128"><img loading="lazy" src="img/cards/trumpet.webp" alt="" title="Trumpet" width="128" height="128"></li>
+      <li><b>Weather</b><img loading="lazy" src="img/cards/rainbow.webp" alt="" title="Rainbow" width="128" height="128"><img loading="lazy" src="img/cards/snow.webp" alt="" title="Snow" width="128" height="128"><img loading="lazy" src="img/cards/thunder.webp" alt="" title="Thunder" width="128" height="128"></li>
+      <li><b>Kitchen</b><img loading="lazy" src="img/cards/teapot.webp" alt="" title="Teapot" width="128" height="128"><img loading="lazy" src="img/cards/spoon.webp" alt="" title="Spoon" width="128" height="128"><img loading="lazy" src="img/cards/pan.webp" alt="" title="Pan" width="128" height="128"></li>
+      <li><b>Clothes</b><img loading="lazy" src="img/cards/shirt.webp" alt="" title="Shirt" width="128" height="128"><img loading="lazy" src="img/cards/scarf.webp" alt="" title="Scarf" width="128" height="128"><img loading="lazy" src="img/cards/boots.webp" alt="" title="Boots" width="128" height="128"></li>
+      <li><b>Jobs</b><img loading="lazy" src="img/cards/chef.webp" alt="" title="Chef" width="128" height="128"><img loading="lazy" src="img/cards/pilot.webp" alt="" title="Pilot" width="128" height="128"><img loading="lazy" src="img/cards/farmer.webp" alt="" title="Farmer" width="128" height="128"></li>
+      <li><b>Space</b><img loading="lazy" src="img/cards/rocket.webp" alt="" title="Rocket" width="128" height="128"><img loading="lazy" src="img/cards/saturn.webp" alt="" title="Saturn" width="128" height="128"><img loading="lazy" src="img/cards/moon.webp" alt="" title="Moon" width="128" height="128"></li>
+      <li><b>Vehicles</b><img loading="lazy" src="img/cards/bus.webp" alt="" title="Bus" width="128" height="128"><img loading="lazy" src="img/cards/train.webp" alt="" title="Train" width="128" height="128"><img loading="lazy" src="img/cards/bicycle.webp" alt="" title="Bicycle" width="128" height="128"></li>
+      <li><b>Body</b><img loading="lazy" src="img/cards/eye.webp" alt="" title="Eye" width="128" height="128"><img loading="lazy" src="img/cards/hand.webp" alt="" title="Hand" width="128" height="128"><img loading="lazy" src="img/cards/ear.webp" alt="" title="Ear" width="128" height="128"></li>
+      <li><b>Places</b><img loading="lazy" src="img/cards/volcano.webp" alt="" title="Volcano" width="128" height="128"><img loading="lazy" src="img/cards/castle.webp" alt="" title="Castle" width="128" height="128"><img loading="lazy" src="img/cards/island.webp" alt="" title="Island" width="128" height="128"></li>
+      <li><b>Desserts</b><img loading="lazy" src="img/cards/cake.webp" alt="" title="Cake" width="128" height="128"><img loading="lazy" src="img/cards/donut.webp" alt="" title="Donut" width="128" height="128"><img loading="lazy" src="img/cards/cupcake.webp" alt="" title="Cupcake" width="128" height="128"></li>
+      <li><b>Home</b><img loading="lazy" src="img/cards/sofa.webp" alt="" title="Sofa" width="128" height="128"><img loading="lazy" src="img/cards/bathtub.webp" alt="" title="Bathtub" width="128" height="128"><img loading="lazy" src="img/cards/door.webp" alt="" title="Door" width="128" height="128"></li>
+      <li><b>Tools</b><img loading="lazy" src="img/cards/hammer.webp" alt="" title="Hammer" width="128" height="128"><img loading="lazy" src="img/cards/saw.webp" alt="" title="Saw" width="128" height="128"><img loading="lazy" src="img/cards/wrench.webp" alt="" title="Wrench" width="128" height="128"></li>
+      <li><b>Myths</b><img loading="lazy" src="img/cards/dragon.webp" alt="" title="Dragon" width="128" height="128"><img loading="lazy" src="img/cards/unicorn.webp" alt="" title="Unicorn" width="128" height="128"><img loading="lazy" src="img/cards/wizard.webp" alt="" title="Wizard" width="128" height="128"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap two">
+    <div id="studio">
+      <h2>The studio</h2>
+      <p>We make small, calm games for phones: easy to learn, playable with one hand, and tricky enough to keep you thinking.</p>
+      <p>Word Albums came out on Google Play in December 2026. It is built with Godot, the open source game engine.</p>
+      <p>Two more puzzle games are in the making. We'll show them here when they are ready to play.</p>
+    </div>
+    <div id="support">
+      <h2>Support</h2>
+      <details><summary>I bought Remove Ads but I still see ads</summary><p>Open Settings in the game and tap Restore purchases, using the Google account you bought it with. Short videos you choose to watch for a reward are still there if you want them.</p></details>
+      <details><summary>Will I lose my progress if I delete the game?</summary><p>Yes. Progress is saved only on your device, so it goes when you uninstall the game or clear its data. A Remove Ads purchase can be restored.</p></details>
+      <details><summary>I'm stuck on a level</summary><p>Every level can be won. Try Undo, a hint or Album Swap, or restart the level and take the cards in a different order.</p></details>
+      <details><summary>How do refunds work?</summary><p>Purchases go through Google Play, and so do refunds. <a href="https://support.google.com/googleplay/answer/2479637">See Google Play's refund steps</a>.</p></details>
+      <p>Something else? Tell us your phone model and the level you are on.</p>
+      <p class="actions"><a class="btn berry" href="mailto:bryanhartono03@gmail.com?subject=Word%20Albums">Email us</a> <span class="mail">bryanhartono03@gmail.com</span></p>
+    </div>
+  </div>
+</section>
+
+<footer class="felt foot">
+  <div class="wrap">
+    <p class="links"><a href="privacy/">Word Albums privacy policy</a> <a href="https://play.google.com/store/apps/details?id=com.wordalbums.game">Word Albums on Google Play</a> <a href="mailto:bryanhartono03@gmail.com">Email</a></p>
+    <p>© 2026 CloudBrew Studio. Google Play is a trademark of Google LLC.</p>
+    <p>Game interface icons: Fluent Emoji by Microsoft (MIT). Typeface: Fredoka (SIL Open Font License). Music: Abstraction (CC0).</p>
+  </div>
+</footer>
+<script src="demo.js"></script>
 </body>
 </html>
